@@ -1,10 +1,10 @@
-# AraVISTA-Bench v1.1.1
+# AraVISTA-Bench v1.2.0
 
 **Evidence-State Reasoning for Selective Arabic Retrieval-Augmented Generation**
 
-AraVISTA-Bench v1.1.1 is the post-review archival release of the controlled Arabic benchmark for evaluating temporal evidence
+AraVISTA-Bench v1.2.0 is the extended post-review archival release of the controlled Arabic benchmark for evaluating temporal evidence
 validity, directed relations among retrieved passages, query-conditioned evidence states,
-state-aware reranking, and selective system actions in retrieval-augmented generation. The core benchmark and frozen v1.1 predictions/configuration are unchanged; v1.1.1 adds supplementary post-review diagnostics.
+state-aware reranking, and selective system actions in retrieval-augmented generation. The core benchmark and frozen v1.1 predictions/configuration are unchanged; v1.1.1 added supplementary post-review diagnostics, and v1.2.0 adds the Round 2 supplementary archive.
 
 ## Authors
 
@@ -75,6 +75,10 @@ Reviewer-requested diagnostic analyses are released under `results/post_review/`
 
 These additions are **post-review diagnostics**. They do not change the original AraVISTA-Bench v1.1 frozen benchmark labels, predictions, thresholds, or frozen reranking configuration. See `results/post_review/README.md` and `docs/DRP_COMPARATOR.md`.
 
+## Round 2 supplementary materials (v1.2.0)
+
+See [`r2_supplement/`](r2_supplement/) for the additional archive containing recovered development records, paired comparator analyses, exploratory validity-interval and relation-propagation experiments, sensitivity analyses, a human-annotated new-source temporal evaluation, and controlled candidate-pool expansion at k = 4, 8, 16, and 32. These diagnostics retain both positive and negative results and do not replace or retune the frozen v1.1 model. The added candidates were not independently annotated; the expansion is not full-corpus retrieval.
+
 ## Data provenance
 
 The benchmark was derived from temporally ordered source chains assembled from publicly
@@ -104,7 +108,7 @@ The release contains the implementation-aligned v1.1 frozen run. The run manifes
 the exact model IDs, model commits, thresholds, reranking weights, software versions,
 10,000 bootstrap resamples, and random seed.
 
-No held-out test-time threshold or weight tuning was performed after the frozen run was examined.
+The frozen configuration was retained unchanged. Exploratory post-review modifications informed by observed errors are reported separately and are not independent held-out estimates.
 
 ## Reproduction
 
@@ -139,10 +143,14 @@ rights and terms.
 
 ## Citation
 
-Latest archived release (v1.1.1): **10.5281/zenodo.23703633**
+Latest archived release (v1.2.0): **10.5281/zenodo.24758971**
 
-Persistent link: https://doi.org/10.5281/zenodo.23703633
+Persistent link: https://doi.org/10.5281/zenodo.24758971
+
+Previous archived release (v1.1.1): https://doi.org/10.5281/zenodo.23703633
+
+Original frozen release (v1.1): https://doi.org/10.5281/zenodo.23277316
 
 Concept DOI for all versions: **10.5281/zenodo.23277315**
 
-See `CITATION.cff` for citation metadata. The v1.1.1 DOI identifies the exact archival release containing the post-review supplementary diagnostics.
+See `CITATION.cff` for citation metadata. The v1.2.0 DOI identifies the archived release containing the original benchmark and both supplementary archives. Historical files retain their original version metadata.
