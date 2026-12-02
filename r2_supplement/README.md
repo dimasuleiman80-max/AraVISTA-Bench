@@ -6,11 +6,11 @@ The frozen v1.1 benchmark and v1.1.1 archival release ([DOI 10.5281/zenodo.23703
 
 ## Final archive prepared 2026-12-02
 
-Expected file: `AraVISTA_R2_Public_Supplement_FINAL.zip` (203 archive entries; 8,200,586 bytes).
+Published file: `AraVISTA_R2_Public_Supplement_FINAL.zip` (203 archive entries; 8,200,586 bytes).
 
 SHA-256: `64170cda9f8406c678e27d309193092ecd73d1e005888254a8f050c0ab912a14`
 
-This supersedes the earlier proposed CANDIDATE archive. The final archive is pending upload and verification. Extract into a working copy and follow its README and SHA256SUMS. The archive includes final de-identified adjudicated labels, not individual annotator files or reviewer responses. Historical status statements inside preserved records refer to their preparation stage.
+This supersedes the earlier proposed CANDIDATE archive. The final archive has been uploaded and verified against the local archive using its Git blob identifier (`2640afcd45fd8603a0b7a1d3cc6bf7690129fb44`) and byte length. Extract into a working copy and follow its README and SHA256SUMS. The archive includes final de-identified adjudicated labels, not individual annotator files or reviewer responses. Historical status statements inside preserved records refer to their preparation stage.
 
 The depth experiment reports core mapped-answer agreement of 84.03%, 86.81%, 81.94%, and 45.83%, and original-reference action agreement of 96.00%, 72.00%, 45.00%, and 35.50%. Added passages were not independently annotated; these are not exhaustive expanded-context accuracy estimates. The original v1.1 model was tested, not IV+Guard. Requested model revisions are documented; resolved commit fingerprints are unavailable.
 
