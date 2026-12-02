@@ -2,14 +2,16 @@
 
 Separate supplement for **AraVISTA: Evidence-State Reasoning for Selective Arabic Retrieval-Augmented Generation**, by Dima Suleiman, Ruba Obiedat and Yazan Al-Zain.
 
-The frozen v1.1 benchmark and v1.1.1 archival release ([DOI 10.5281/zenodo.23703633](https://doi.org/10.5281/zenodo.23703633)) remain unchanged. R2 contains post-review exploratory diagnostics, sensitivity analyses and a small new-source temporal evaluation. The latter is not evidence of broad generalization or statistically established superiority.
+The frozen v1.1 benchmark and v1.1.1 archival release ([DOI 10.5281/zenodo.23703633](https://doi.org/10.5281/zenodo.23703633)) remain unchanged. This supplement contains post-review exploratory diagnostics, recovered development records, sensitivity analyses, a small new-source temporal evaluation, and controlled candidate-pool expansion at k=4, 8, 16 and 32. It does not establish broad generalization or full-corpus retrieval performance. The original frozen model is not retuned.
 
-## Archive
+## Final archive prepared 2026-12-02
 
-Expected file: `AraVISTA_R2_Public_Supplement_CANDIDATE.zip` (153 archive entries; 1,207,933 bytes).
+Expected file: `AraVISTA_R2_Public_Supplement_FINAL.zip` (203 archive entries; 8,200,586 bytes).
 
-SHA-256: `370a057f44e64dc1f0ac1bfd9da5e72336948730981e1115beaa44482abface6`
+SHA-256: `64170cda9f8406c678e27d309193092ecd73d1e005888254a8f050c0ab912a14`
 
-The archive is pending upload and verification. Extract into a working copy and follow its README and SHA256SUMS. The archive includes final de-identified adjudicated labels, not individual annotator files. Historical status statements inside the preserved archive refer to its preparation stage.
+This supersedes the earlier proposed CANDIDATE archive. The final archive is pending upload and verification. Extract into a working copy and follow its README and SHA256SUMS. The archive includes final de-identified adjudicated labels, not individual annotator files or reviewer responses. Historical status statements inside preserved records refer to their preparation stage.
 
-Data, documentation and results: CC BY 4.0 as approved for this supplement, subject to third-party material notices. Linked official webpages are not relicensed. A new Zenodo version DOI has not yet been issued.
+The depth experiment reports core mapped-answer agreement of 84.03%, 86.81%, 81.94%, and 45.83%, and original-reference action agreement of 96.00%, 72.00%, 45.00%, and 35.50%. Added passages were not independently annotated; these are not exhaustive expanded-context accuracy estimates. The original v1.1 model was tested, not IV+Guard. Requested model revisions are documented; resolved commit fingerprints are unavailable.
+
+Data, documentation and results: CC BY 4.0, subject to third-party material notices. Code and notebooks are supplied for reproduction; no separate software license is asserted. Linked webpages and models are not relicensed. A new Zenodo version DOI has not yet been issued.
