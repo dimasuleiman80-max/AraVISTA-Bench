@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use AraVISTA-Bench, please cite the dataset and the accompanying article."
-title: "AraVISTA-Bench v1.1.1: Evidence-State Reasoning Benchmark for Selective Arabic RAG"
+title: "AraVISTA-Bench v1.2.0: Evidence-State Reasoning Benchmark for Selective Arabic RAG"
 type: dataset
-version: "1.1.1"
-date-released: 2026-10-27
+version: "1.2.0"
+date-released: 2026-12-02
 authors:
   - family-names: "Suleiman"
     given-names: "Dima"
@@ -15,7 +15,7 @@ authors:
     given-names: "Yazan"
     affiliation: "The University of Jordan"
 repository-code: "https://github.com/dimasuleiman80-max/AraVISTA-Bench"
-url: "https://doi.org/10.5281/zenodo.23703633"
+url: "https://doi.org/10.5281/zenodo.24758971"
 license: "CC-BY-4.0"
 
-doi: "10.5281/zenodo.23703633"
+doi: "10.5281/zenodo.24758971"
