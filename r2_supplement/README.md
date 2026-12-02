@@ -14,4 +14,4 @@ This supersedes the earlier proposed CANDIDATE archive. The final archive has be
 
 The depth experiment reports core mapped-answer agreement of 84.03%, 86.81%, 81.94%, and 45.83%, and original-reference action agreement of 96.00%, 72.00%, 45.00%, and 35.50%. Added passages were not independently annotated; these are not exhaustive expanded-context accuracy estimates. The original v1.1 model was tested, not IV+Guard. Requested model revisions are documented; resolved commit fingerprints are unavailable.
 
-Data, documentation and results: CC BY 4.0, subject to third-party material notices. Code and notebooks are supplied for reproduction; no separate software license is asserted. Linked webpages and models are not relicensed. A new Zenodo version DOI has not yet been issued.
+Data, documentation and results: CC BY 4.0, subject to third-party material notices. Code and notebooks are supplied for reproduction; no separate software license is asserted. Linked webpages and models are not relicensed. Archived in AraVISTA-Bench v1.2.0 (2 December 2026): https://doi.org/10.5281/zenodo.24758971. The prior version DOI remains unchanged.
